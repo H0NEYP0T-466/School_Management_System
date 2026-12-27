@@ -1,9 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
-<title id="t">EduAdminPro</title><desc id="d">School management desktop dashboard illustration in the project's teal and white palette, showing student and teacher records, dashboard cards, and a school building.</desc>
-<rect width="1200" height="320" fill="#e9eff1"/><path d="M0 0H370L330 320H0Z" fill="#04577a"/><g transform="translate(55 25)" stroke="#fff" stroke-width="4" stroke-linejoin="round" fill="none"><path d="M38 77V25L112 0 186 25V77M0 39L38 77H186L224 39M13 38V122H211V38M94 122V77H130V122M53 58H73V83H53ZM151 58H171V83H151Z"/><path d="M112 0v-15H156l-12 8 12 7h-44" fill="#f2cd85" stroke="#f2cd85"/></g>
-<text x="36" y="194" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#ffffff">EduAdminPro</text><text x="37" y="230" font-family="Arial,sans-serif" font-size="24" fill="#f5f8fb">School Management</text><text x="37" y="264" font-family="monospace" font-size="18" fill="#d9f3ff">C# · WINFORMS · LOCALDB</text>
-<g transform="translate(395 23)"><rect width="775" height="274" rx="9" fill="#fff" stroke="#9eb4bc" stroke-width="3"/><path d="M0 33H775" stroke="#c4d0d5"/><text x="16" y="23" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#04577a">EduAdminPro / administrative dashboard</text><path d="M729 17h12m11-6 12 12m0-12-12 12" stroke="#587681" stroke-width="2"/><rect y="34" width="167" height="240" fill="#04577a"/>
-<g fill="#fff" font-family="Arial,sans-serif" font-size="17"><text x="18" y="74" font-weight="bold">ADMIN MENU</text><text x="18" y="115">Dashboard</text><text x="18" y="153">Add Students</text><text x="18" y="190">Add Teachers</text><text x="18" y="229">Logout</text></g><path d="M12 87H155" stroke="#9dd2e3"/>
-<g fill="#04577a"><rect x="186" y="52" width="174" height="66" rx="4"/><rect x="374" y="52" width="174" height="66" rx="4"/><rect x="562" y="52" width="194" height="66" rx="4"/></g><g font-family="Arial,sans-serif" font-size="20" fill="#fff" font-weight="bold"><text x="199" y="83">Students</text><text x="387" y="83">Teachers</text><text x="574" y="83">Graduates</text></g><g stroke="#b5dce6" fill="none" stroke-width="2.5"><path d="M200 98h143M389 98h144M575 98h164"/></g>
-<g font-family="Arial,sans-serif" font-size="18" fill="#04577a"><text x="186" y="146" font-weight="bold">Student directory</text><rect x="186" y="163" width="570" height="32" fill="#04577a"/><g fill="#fff" font-size="16"><text x="199" y="185">ID</text><text x="275" y="185">Student</text><text x="478" y="185">Status</text><text x="638" y="185">Records</text></g><path d="M186 215H756M186 239H756M186 258H756" stroke="#cadae0"/><path d="M208 204h42M275 204h158M478 204h80M638 204h70M208 228h32M275 228h130M478 228h80M638 228h55M208 250h42M275 250h142" stroke="#91aebb" stroke-width="4"/></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">EduAdminPro — School Management System</title><desc id="desc">An elegant architectural school building with teal roof, arched entry and warm-lit windows, inspired by the school's C# administration application.</desc>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e7f3f3"/><stop offset="1" stop-color="#c2dce3"/></linearGradient>
+<linearGradient id="wall" x2=".1" y2="1"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#d8ceba"/></linearGradient>
+<linearGradient id="roof" x2="0" y2="1"><stop stop-color="#147c98"/><stop offset="1" stop-color="#04577a"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#355f70"/><stop offset="1" stop-color="#85b9c1"/></linearGradient>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<g transform="translate(650 31)">
+<ellipse cx="250" cy="269" rx="272" ry="21" fill="#728d92" opacity=".25"/>
+<path d="M18 251H508L453 272H-31Z" fill="#aeb9b1"/><path d="M55 238H477L448 251H26Z" fill="#d7d4c1"/>
+<path d="M34 100H199V240H34Z" fill="url(#wall)" stroke="#a5b7b2" stroke-width="2"/><path d="M199 100H379V240H199Z" fill="#e9e0cf"/><path d="M379 100H477V240H379Z" fill="#d6cbb8" stroke="#a5b7b2" stroke-width="2"/>
+<path d="M18 105L55 73H199V105ZM379 73H459L495 105H379Z" fill="url(#roof)" stroke="#45798c" stroke-width="2"/>
+<path d="M175 94L264 25 365 94Z" fill="url(#roof)" stroke="#04577a" stroke-width="2"/><path d="M203 92H338V240H203Z" fill="#fff5dd" stroke="#c4c3b1" stroke-width="2"/><path d="M338 92L372 105V240H338Z" fill="#d3ccba"/>
+<path d="M194 92H345V103H194Z" fill="#c9bda1"/><path d="M203 122H338" stroke="#b7ac95" stroke-width="2"/>
+<circle cx="270" cy="79" r="21" fill="#f6ead5" stroke="#507a85" stroke-width="3"/><path d="M270 66V79L281 86" fill="none" stroke="#04577a" stroke-width="3" stroke-linecap="round"/>
+<path d="M241 240V184Q241 154 270 154Q299 154 299 184V240Z" fill="url(#glass)" stroke="#5e8790" stroke-width="3"/><path d="M270 158V239M244 194H296" stroke="#c4d4cf" stroke-width="2"/>
+<g fill="url(#glass)" stroke="#708c91" stroke-width="2"><rect x="52" y="124" width="42" height="38" rx="3"/><rect x="108" y="124" width="42" height="38" rx="3"/><rect x="164" y="124" width="23" height="38" rx="3"/><rect x="52" y="181" width="42" height="42" rx="3"/><rect x="108" y="181" width="42" height="42" rx="3"/><rect x="164" y="181" width="23" height="42" rx="3"/><rect x="394" y="124" width="30" height="38" rx="3"/><rect x="435" y="124" width="30" height="38" rx="3"/><rect x="394" y="181" width="30" height="42" rx="3"/><rect x="435" y="181" width="30" height="42" rx="3"/></g>
+<g stroke="#bfd4cf" stroke-width="1.5"><path d="M73 124V162M129 124V162M73 181V223M129 181V223M409 124V162M450 124V162M409 181V223M450 181V223"/></g>
+<path d="M270 25V-1" stroke="#04577a" stroke-width="3"/><path d="M270 0H318L308 13H270" fill="#e6b877"/><path d="M20 240H211M338 240H492" stroke="#928c78" stroke-width="3"/><g fill="#548d83"><ellipse cx="14" cy="224" rx="27" ry="35"/><ellipse cx="503" cy="225" rx="27" ry="39"/></g><g fill="#7fb5a0"><ellipse cx="8" cy="210" rx="15" ry="19"/><ellipse cx="497" cy="208" rx="17" ry="21"/></g>
+</g>
+<g fill="#04577a"><text x="55" y="155" font-family="Arial,sans-serif" font-size="82" font-weight="bold" letter-spacing="-4">EduAdminPro</text><text x="61" y="211" font-family="Georgia,serif" font-size="35" fill="#3c6778">School Management System</text><path d="M62 232H425" stroke="#d3a965" stroke-width="3"/></g>
 </svg>
