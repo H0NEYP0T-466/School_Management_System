@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use School_Management_System, please cite this repository and record the commit you used.
+title: School_Management_System
+authors:
+- given-names: Muhammad
+  family-names: Fezan
+  website: https://github.com/H0NEYP0T-466
+repository-code: https://github.com/H0NEYP0T-466/School_Management_System
+type: software
